@@ -1,6 +1,7 @@
 # TTHCM
 TTHCM
 CHƯONG 1: KHÁI NIỆM, ĐỐI TƯỢNG, PHƯƠNG PHÁP NGHIÊN CỨU VÀ Ý NGHĨA HỌC TẬP MÔN TƯ TƯỞNG HỒ CHÍ MINH
+
 Câu 1: Tư tưởng là gì?
 
 Đáp án: Là sự phản ánh của hiện thực trong ý thức.
