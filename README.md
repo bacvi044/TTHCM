@@ -84,7 +84,9 @@ Phương pháp lịch sử: Nghiên cứu sự vật, hiện tượng theo trìn
 
 Câu 27: Ý nghĩa của việc học tập môn học Tư tưởng Hồ Chí Minh là gì? Luận điểm "Nâng cao năng lực tư duy lý luận" được hiểu như thế nào?
 Đáp án: Góp phần nâng cao năng lực tư duy lý luận; giáo dục và thực hành đạo đức cách mạng, củng cố niềm tin khoa học gắn liền với trau dồi tình cảm cách mạng, bồi dưỡng lòng yêu nước; xây dựng, rèn luyện phương pháp và phong cách công tác. Trong đó, "Nâng cao năng lực tư duy lý luận" được hiểu là người học đã có nền tảng tư duy lý luận nhất định, và hiện tại nền tảng đó cần tiếp tục được bồi dưỡng và phát triển thêm lên.
+
 CHƯƠNG 2: CƠ SỞ, QUÁ TRÌNH HÌNH THÀNH VÀ PHÁT TRIỂN TƯ TƯỞNG HỒ CHÍ MINH
+
 Câu 28: Thực dân Pháp bắt đầu tiến hành xâm lược Việt Nam từ năm nào? Triều đình nhà Nguyễn ký Hiệp ước Hác-măng và Hiệp ước Pa-tơ-nốt khi nào?
 Đáp án: Pháp bắt đầu xâm lược năm 1858. Triều đình nhà Nguyễn ký Hiệp ước Quý Mùi (Hác-măng) ngày 25/8/1883 và Hiệp ước Pa-tơ-nốt ngày 6/6/1884.
 
@@ -114,10 +116,11 @@ Phan Bội Châu với chủ trương cầu ngoại viện, dùng bạo lực kh
 Phan Châu Trinh với chủ trương "ỷ Pháp cầu tiến bộ", khai thông dân trí, nâng cao dân khí: Hồ Chí Minh nhận xét chẳng khác nào "xin giặc rủ lòng thương".
 
 Câu 36: Cơ sở hình thành tư tưởng Hồ Chí Minh gồm những yếu tố nào?
-Đáp án:
-
+Đáp án: 
 Cơ sở thực tiễn (Việt Nam và thế giới cuối thế kỷ XIX - đầu thế kỷ XX).
+
 Cơ sở lý luận: Giá trị truyền thống tốt đẹp của dân tộc Việt Nam; Tinh hoa văn hóa nhân loại; Chủ nghĩa Mác - Lênin (cơ sở lý luận quan trọng nhất, quyết định bản chất tư tưởng Hồ Chí Minh).
+
 Nhân tố chủ quan: Phẩm chất cá nhân, khả năng tư duy và trí tuệ của Hồ Chí Minh.
 
 Câu 37: Giá trị truyền thống dân tộc nào là nền tảng tư tưởng, điểm xuất phát, động lực thúc đẩy Hồ Chí Minh ra đi tìm đường cứu nước và là cơ sở quan trọng nhất giúp Người xây dựng hệ thống quan điểm của mình?
@@ -154,47 +157,78 @@ Câu 47: Trong các thời kỳ hình thành và phát triển tư tưởng Hồ
 Đáp án:
 
 Thời kỳ 1 (Trước ngày 5/6/1911): Hình thành tư tưởng yêu nước và có chí hướng tìm đường cứu nước mới. (Đề thi thường cố tình ghi nhầm thành trước năm 1915).
+
 Thời kỳ 2 (Từ 6/1911 đến cuối năm 1920): Dần dần hình thành tư tưởng cứu nước, giải phóng dân tộc Việt Nam theo con đường cách mạng vô sản.
+
 Thời kỳ 3 (Từ cuối năm 1920 đến đầu năm 1930): Hình thành những nội dung cơ bản tư tưởng về cách mạng Việt Nam.
+
 Thời kỳ 4 (Từ đầu năm 1930 đến đầu năm 1941): Vượt qua thử thách, giữ vững đường lối, phương pháp cách mạng Việt Nam đúng đắn, sáng tạo. (Đề thi thường cố tình ghi nhầm thành 1930 đến 1945).
+
 Thời kỳ 5 (Từ đầu năm 1941 đến tháng 9/1969): Tư tưởng Hồ Chí Minh tiếp tục phát triển, hoàn thiện, soi đường cho sự nghiệp cách mạng của Đảng và nhân dân ta.
 
 Câu 48: Các mốc sự kiện tiểu sử và hoạt động cách mạng quan trọng của Hồ Chí Minh cần ghi nhớ:
 Đáp án:
 
 Năm 1895: Gia đình Bác Hồ đến Huế lần thứ nhất.
+
 Năm 1901: Nguyễn Sinh Cung lấy tên là Nguyễn Tất Thành. (Lưu ý: Nguyễn Sinh Cung không được tính là tên hoạt động cách mạng).
+
 Năm 1908: Tham gia phong trào chống thuế ở Trung Kỳ.
+
 Ngày 5/6/1911: Ra đi tìm đường cứu nước trên tàu buôn của Pháp mang tên Đô đốc Latouche-Tréville, làm nghề phụ bếp.
+
 Ngày 6/7/1911: Đến cảng Mác-xây (Pháp) lần đầu tiên.
+
 Giai đoạn 1913 - 1917 ở Anh: Làm nhiều nghề để kiếm sống như đầu bếp, đốt than, làm bánh... (Ở Mỹ Người sống chủ yếu ở thành phố Boston).
+
 Năm 1917: Trở lại Paris (Pháp) từ Anh.
-Ngày 18/6/1919: Lấy tên Nguyễn Ái Quốc, gửi bản Yêu sách của nhân dân An Nam gồm 8 điểm tới Hội nghị Véc-xây (được đăng trên báo Nhân đạo - L'Humanité) đòi quyền tự do, dân chủ, bình đẳng pháp lý cho nhân dân Đông Dương.
-Tháng 7/1920 (ngày 16-17/7/1920): Đọc "Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa" của V.I. Lênin trên báo Nhân đạo, tìm thấy con đường cứu nước giải phóng dân tộc (con đường cách mạng vô sản).
+
+Ngày 18/6/1919: Lấy tên Nguyễn Ái Quốc, gửi bản Yêu sách của nhân dân An Nam gồm 8 điểm tới Hội nghị Véc-xây (được đăng trên báo Nhân đạo - L'Humanité) đòi quyền tự do, dân chủ, bình đẳng 
+pháp lý cho nhân dân Đông Dương.
+
+Tháng 7/1920 (ngày 16-17/7/1920): Đọc "Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa" của V.I. Lênin trên báo Nhân đạo, tìm thấy con đường cứu nước giải 
+phóng dân tộc (con đường cách mạng vô sản).
+
 Ngày 25 - 30/12/1920: Tham dự Đại hội lần thứ XVIII của Đảng Xã hội Pháp tại thành phố Tua, bỏ phiếu tán thành Quốc tế Cộng sản, tham gia sáng lập Đảng Cộng sản Pháp, trở thành người cộng sản Việt Nam đầu tiên.
+
 Năm 1921: Sáng lập Hội Liên hiệp thuộc địa tại Paris.
+
 Năm 1922 (tháng 4/1922): Được bầu làm Trưởng Tiểu ban Nghiên cứu vấn đề dân tộc thuộc địa của Đảng Cộng sản Pháp và sáng lập báo Người cùng khổ (Le Paria).
+
 Năm 1924 (tại Đại hội V Quốc tế Cộng sản): Được cử làm Ủy viên Ban Phương Đông, Trưởng Tiểu ban Đông Dương; phê phán các Đảng Cộng sản châu Âu chưa thi hành chính sách tích cực trong vấn đề thuộc địa (tại phiên họp thứ 22).
+
 Tháng 6/1925: Sáng lập Hội Việt Nam Cách mạng Thanh niên (tổ chức tiền thân của Đảng) và ra báo Thanh niên (tờ báo cách mạng đầu tiên bằng tiếng Việt).
+
 Năm 1925: Xuất bản tác phẩm "Bản án chế độ thực dân Pháp" bằng tiếng Pháp tại Paris.
+
 Năm 1927: Xuất bản tác phẩm "Đường kách mệnh" — sự chuẩn bị mọi mặt về chính trị, tư tưởng, tổ chức cho sự ra đời của Đảng Cộng sản Việt Nam.
+
 Giai đoạn 1928 - 1929: Hoạt động tại Thái Lan với bí danh Thầu Chín.
+
 Đầu năm 1930 (tháng 2/1930): Chủ trì Hội nghị hợp nhất 3 tổ chức cộng sản thành Đảng Cộng sản Việt Nam tại Hương Cảng (Trung Quốc), thông qua Cương lĩnh chính trị đầu tiên (Chánh cương vắn tắt, Sách lược vắn tắt).
+
 Tháng 6/1931 (ngày 6/6/1931): Bị thực dân Anh bắt giam tại Hồng Kông.
+
 Ngày 28/1/1941: Trở về Tổ quốc sau 30 năm hoạt động ở nước ngoài, đặt chân lên Pác Bó (Hà Quảng, Cao Bằng).
+
 Tháng 5/1941: Chủ trì Hội nghị Trung ương 8, khẳng định quyền lợi dân tộc giải phóng cao hơn hết thảy; ngày 19/5/1941 sáng lập Mặt trận Việt Minh.
+
 Tháng 8/1942 - 9/1943: Bị chính quyền Tưởng Giới Thạch bắt giam ở Quảng Tây (Trung Quốc), viết tác phẩm "Nhật ký trong tù".
+
 Năm 1965: Bắt đầu viết bản Di chúc lịch sử.
 
 Câu 49: Điền cụm từ vào câu nói trong bài "Con đường dẫn tôi đến chủ nghĩa Lênin" (1960): "Lúc đầu, chính là..., chứ chưa phải chủ nghĩa cộng sản đã đưa tôi tin theo Lênin, tin theo Quốc tế thứ ba" và "Tôi kính yêu Lênin vì Lênin là...".
 Đáp án: "chủ nghĩa yêu nước" / "một người yêu nước vĩ đại đã giải phóng cho đồng bào mình".
 
 Câu 50: Hội nghị Trung ương Đảng nào đã phê phán Hội nghị hiệp nhất Đảng do Nguyễn Ái Quốc chủ trì là "chỉ lo đến phản đế mà quên mất lợi ích giai cấp đấu tranh", đồng thời Đại hội VI Quốc tế Cộng sản phê phán tư tưởng sáng tạo của Người là gì? Hội nghị nào đã khẳng định lại đường lối đúng đắn của Người?
+
 Đáp án: Hội nghị Trung ương tháng 10/1930 đã chịu ảnh hưởng quan điểm "tả khuynh" của Quốc tế Cộng sản (Đại hội VI Quốc tế Cộng sản phê phán Hồ Chí Minh mắc khuynh hướng "dân tộc chủ nghĩa"). Đến Đại hội VII Quốc tế Cộng sản (1935) đã thừa nhận và sửa chữa sai lầm này; tại Việt Nam, Hội nghị Trung ương tháng 5/1941 (Hội nghị Trung ương 8) đã khẳng định lại hoàn toàn tư tưởng Hồ Chí Minh, trở thành yếu tố chỉ đạo cách mạng Việt Nam.
 
 Câu 51: Tác phẩm "Người đi tìm hình của nước" viết về hành trình cứu nước của Bác Hồ do ai sáng tác?
 Đáp án: Nhà thơ Chế Lan Viên.
+
 CHƯƠNG 3: TƯ TƯỞNG HỒ CHÍ MINH VỀ ĐỘC LẬP DÂN TỘC VÀ CHỦ NGHĨA XÃ HỘI
+
 Câu 52: Trong những vấn đề sau, nội dung cốt lõi, trung tâm của Tư tưởng Hồ Chí Minh là vấn đề gì?
 Đáp án: Độc lập dân tộc gắn liền với chủ nghĩa xã hội.
 
@@ -208,8 +242,11 @@ Câu 55: Các nội dung cơ bản về độc lập dân tộc theo tư tưởn
 Đáp án:
 
 Độc lập, tự do là quyền thiêng liêng, bất khả xâm phạm của tất cả các dân tộc ("Tất cả các dân tộc trên thế giới đều sinh ra bình đẳng, dân tộc nào cũng có quyền sống, quyền sung sướng và quyền tự do").
+
 Độc lập dân tộc phải gắn liền với tự do, cơm no, áo ấm và hạnh phúc của nhân dân ("Nước độc lập mà dân không hưởng hạnh phúc tự do, thì độc lập cũng chẳng có nghĩa lý gì").
+
 Độc lập dân tộc phải là nền độc lập thật sự, hoàn toàn và triệt để (tự quyết về ngoại giao, có quân đội riêng, có nền tài chính riêng; "Độc lập nghĩa là chúng tôi điều khiển lấy mọi công việc của chúng tôi, không có sự can thiệp ở ngoài vào").
+
 Độc lập dân tộc gắn liền với thống nhất và toàn vẹn lãnh thổ ("Nước Việt Nam là một, dân tộc Việt Nam là một" — khẳng định tại mốc 1/1958).
 
 Câu 56: Luận điểm của Hồ Chí Minh: "Nước Việt Nam có quyền hưởng tự do và độc lập, và sự thật đã trở thành một nước tự do độc lập. Toàn thể dân tộc Việt Nam quyết đem tất cả tinh thần và lực lượng, tính mạng và của cải để giữ vững quyền tự do, độc lập ấy" được trích trong tác phẩm nào?
@@ -262,7 +299,9 @@ Câu 70: Hồ Chí Minh đưa ra các lời kêu gọi lịch sử vào những 
 Đáp án:
 
 Ngày 18/8/1945: Lời kêu gọi Tổng khởi nghĩa giành chính quyền ("Toàn quốc đồng bào hãy đứng dậy đem sức ta mà tự giải phóng cho ta").
+
 Ngày 19/12/1946: Lời kêu gọi toàn quốc kháng chiến ("Chúng ta thà hy sinh tất cả, chứ nhất định không chịu mất nước...", kể tên 5 loại vũ khí: súng, gươm, cuốc, thuổng, gậy gộc).
+
 Ngày 17/7/1966: Lời kêu gọi đồng bào và chiến sĩ cả nước ("Không có gì quý hơn độc lập, tự do").
 
 Câu 71: Hồ Chí Minh khẳng định tính tất yếu của chủ nghĩa xã hội ở Việt Nam từ khi nào và trong tác phẩm nào? Người tiếp cận CNXH từ những phương diện nào?
@@ -272,15 +311,20 @@ Câu 72: Theo Hồ Chí Minh, hai giai đoạn của chủ nghĩa cộng sản (
 Đáp án:
 
 Giống nhau: Sức sản xuất đã phát triển cao; tư liệu sản xuất đều là của chung (công hữu); không có giai cấp áp bức bóc lột.
+
 Khác nhau: Chủ nghĩa xã hội vẫn còn chút ít vết tích của xã hội cũ, còn xã hội cộng sản thì không còn vết tích của xã hội cũ.
 
 Câu 73: Theo giáo trình Tư tưởng Hồ Chí Minh, xã hội xã hội chủ nghĩa có mấy đặc trưng cơ bản và thể hiện trên các lĩnh vực nào?
 Đáp án: Có 5 đặc trưng cơ bản:
 
 Về chính trị: Là xã hội do nhân dân làm chủ (có chế độ dân chủ).
+
 Về kinh tế: Có nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại và chế độ công hữu về tư liệu sản xuất chủ yếu ("Chủ nghĩa xã hội là lấy nhà máy, xe lửa, ngân hàng... làm của chung").
+
 Về văn hóa, đạo đức và các quan hệ xã hội: Có trình độ phát triển cao về văn hóa và đạo đức, bảo đảm sự công bằng, hợp lý trong các quan hệ xã hội.
+
 Về chủ thể xây dựng: Chủ nghĩa xã hội là công trình tập thể của nhân dân dưới sự lãnh đạo của Đảng Cộng sản.
+
 (Lưu ý: Luận điểm "Xã hội XHCN là một liên hiệp của những người lao động tự do, tự do của mỗi người là điều kiện cho sự phát triển tự do của mọi người" là của C. Mác - Ph. Ăngghen, không phải của Hồ Chí Minh).
 
 Câu 74: Mục tiêu tổng quát, mục tiêu cao nhất của chủ nghĩa xã hội ở Việt Nam theo Hồ Chí Minh là gì?
@@ -290,14 +334,18 @@ Câu 75: Đoạn trích: "Điều mong muốn cuối cùng của tôi là: Toàn
 Đáp án: Mục tiêu của chủ nghĩa xã hội ở Việt Nam (trong Di chúc).
 
 Câu 76: Theo Hồ Chí Minh, động lực quan trọng, bao trùm và quyết định nhất của chủ nghĩa xã hội là gì? Để phát huy động lực con người cần làm gì và phải chống lại những trở lực nào?
+
 Đáp án: Động lực quan trọng và quyết định nhất là Con người (với nòng cốt là sức mạnh đoàn kết của cả cộng đồng dân tộc). Để phát huy động lực con người cần kết hợp lợi ích vật chất và tinh thần, thực hiện công bằng xã hội ("Chúng ta không sợ thiếu, chỉ sợ không công bằng") và chế độ làm khoán ("Chế độ làm khoán là một điều kiện của CNXH..."). Đồng thời phải chống lại các trở lực: chủ nghĩa cá nhân ("kẻ địch hung ác của chủ nghĩa xã hội"); bệnh tham ô, lãng phí, quan liêu ("giặc nội xâm"); sự chia rẽ, bè phái, mất đoàn kết.
 
 Câu 77: Theo Hồ Chí Minh, Việt Nam quá độ lên chủ nghĩa xã hội theo phương thức nào? Đặc điểm to nhất và tính chất của thời kỳ quá độ ở nước ta là gì?
 Đáp án:
 
 Phương thức: Quá độ gián tiếp (từ một nước tiền tư bản chủ nghĩa đi lên CNXH).
+
 Đặc điểm to nhất: Từ một nước nông nghiệp lạc hậu tiến thẳng lên chủ nghĩa xã hội không phải kinh qua giai đoạn phát triển tư bản chủ nghĩa.
+
 Tính chất: Là thời kỳ cải biến sâu sắc nhất, triệt để nhất nhưng phức tạp, lâu dài, khó khăn, gian khổ.
+
 Mâu thuẫn cơ bản: Mâu thuẫn giữa nhu cầu phát triển cao của đất nước theo xu hướng tiến bộ và thực trạng kinh tế - xã hội quá thấp kém của nước ta.
 
 Câu 78: Nhiệm vụ lịch sử và các lĩnh vực kinh tế trong thời kỳ quá độ lên CNXH ở Việt Nam theo Hồ Chí Minh:
@@ -308,13 +356,19 @@ Về kinh tế: Tồn tại nền kinh tế nhiều thành phần (trước 1954
 
 Câu 79: Các nguyên tắc và bước đi xây dựng chủ nghĩa xã hội trong thời kỳ quá độ theo tư tưởng Hồ Chí Minh là gì? (Chọn phương án sai nếu đề hỏi ngược).
 Đáp án:
+4 nguyên tắc: (1) Mọi tư tưởng, hành động phải được thực hiện trên nền tảng chủ nghĩa Mác - Lênin; 
+(2) Phải giữ vững độc lập dân tộc;
+(3) Phải đoàn kết, học tập kinh nghiệm của các nước anh em;
+(4) Xây phải đi đôi với chống. (Sai nếu nói: "Phải tranh thủ mọi lực lượng trên thế giới" hay "Chống lại phong tục tập quán lạc hậu" là nguyên tắc/điều kiện).
 
-4 nguyên tắc: (1) Mọi tư tưởng, hành động phải được thực hiện trên nền tảng chủ nghĩa Mác - Lênin; (2) Phải giữ vững độc lập dân tộc; (3) Phải đoàn kết, học tập kinh nghiệm của các nước anh em; (4) Xây phải đi đôi với chống. (Sai nếu nói: "Phải tranh thủ mọi lực lượng trên thế giới" hay "Chống lại phong tục tập quán lạc hậu" là nguyên tắc/điều kiện).
 Bước đi và phương châm: Tiến dần dần từng bước, căn cứ vào đặc điểm lịch sử cụ thể của nước ta, đi bước nào chắc bước ấy; phương châm "tiến nhanh, tiến mạnh, tiến vững chắc lên chủ nghĩa xã hội".
 
 Câu 80: Quan hệ giữa độc lập dân tộc và chủ nghĩa xã hội theo tư tưởng Hồ Chí Minh thể hiện như thế nào? Điều kiện bảo đảm độc lập dân tộc gắn liền với CNXH là gì?
+
 Đáp án: Độc lập dân tộc là cơ sở, tiền đề để tiến lên chủ nghĩa xã hội; chủ nghĩa xã hội là điều kiện để bảo đảm nền độc lập dân tộc vững chắc. Điều kiện bảo đảm gồm: (1) Phải bảo đảm vai trò lãnh đạo tuyệt đối của Đảng Cộng sản; (2) Phải củng cố và tăng cường khối đại đoàn kết dân tộc, nền tảng là khối liên minh công - nông - trí thức; (3) Phải đoàn kết, gắn bó chặt chẽ với cách mạng thế giới.
+
 CHƯƠNG 4: TƯ TƯỞNG HỒ CHÍ MINH VỀ ĐẢNG CỘNG SẢN VIỆT NAM VÀ NHÀ NƯỚC CỦA NHÂN DÂN, DO NHÂN DÂN, VÌ NHÂN DÂN
+
 Câu 81: Theo tư tưởng Hồ Chí Minh, nhân tố quyết định hàng đầu đưa cách mạng Việt Nam đi đến thắng lợi là gì? Luận điểm "Cách mệnh trước hết phải có đảng cách mệnh..." được trích ở tác phẩm nào?
 Đáp án: Phải có Đảng Cộng sản lãnh đạo. Luận điểm: "Cách mệnh trước hết phải có đảng cách mệnh, để trong thì vận động và tổ chức dân chúng, ngoài thì liên lạc với dân tộc bị áp bức và vô sản giai cấp ở mọi nơi. Đảng có vững, cách mệnh mới thành công, cũng như người cầm lái có vững thuyền mới chạy" được trích trong tác phẩm "Đường kách mệnh" (1927), khẳng định vai trò lãnh đạo của Đảng.
 
@@ -337,7 +391,10 @@ Câu 87: Khi khẳng định Đảng Cộng sản Việt Nam là "người lãnh
 Đáp án:
 
 Xác định phương thức cầm quyền và mối quan hệ mật thiết giữa Đảng với dân.
-Khẳng định quyền lãnh đạo duy nhất thuộc về Đảng Cộng sản; Đảng phải có tài năng, trí tuệ; đối tượng lãnh đạo là quần chúng nhân dân; Đảng lãnh đạo quần chúng bằng đường lối, chủ trương, chính sách, bằng giáo dục thuyết phục, gắn bó mật thiết với dân và đảng viên phải đi đầu gương mẫu trong mọi việc.
+
+Khẳng định quyền lãnh đạo duy nhất thuộc về Đảng Cộng sản; Đảng phải có tài năng, trí tuệ; đối tượng lãnh đạo là quần chúng nhân dân; Đảng lãnh đạo quần chúng bằng đường lối, chủ trương, 
+
+chính sách, bằng giáo dục thuyết phục, gắn bó mật thiết với dân và đảng viên phải đi đầu gương mẫu trong mọi việc.
 
 Câu 88: Luận điểm: "Đảng muốn vững thì phải có chủ nghĩa làm cốt, trong đảng ai cũng phải hiểu, ai cũng phải theo chủ nghĩa ấy. Đảng mà không có chủ nghĩa cũng như người không có trí khôn, tàu không có bàn chỉ nam..." đề cập đến vấn đề gì và trích trong tác phẩm nào?
 Đáp án: Nền tảng tư tưởng, lý luận của Đảng (Chủ nghĩa Mác - Lênin); trích trong tác phẩm "Đường kách mệnh" (1927).
@@ -347,19 +404,25 @@ Câu 89: Các nguyên tắc trong hoạt động xây dựng Đảng kiểu mớ
 
 Tập trung dân chủ — là nguyên tắc tổ chức cơ bản của Đảng (điều kiện tiên quyết là phải thực hành dân chủ rộng rãi trong Đảng; lưu ý: tập trung và dân chủ có mối liên hệ mật thiết, thống nhất với nhau).
 Tập thể lãnh đạo, cá nhân phụ trách — là nguyên tắc lãnh đạo của Đảng (cần tránh hai điều: độc đoán chuyên quyền, coi thường tập thể; và dựa dẫm tập thể, không dám quyết đoán, "người này ủy cho người kia... kết quả là không ai thi hành").
+
 Tự phê bình và phê bình — là nguyên tắc sinh hoạt của Đảng, là việc làm thường xuyên và là "thang thuốc tốt nhất để làm cho phần tốt trong mỗi tổ chức và mỗi con người nảy nở như hoa mùa xuân và phần xấu bị mất dần đi". Khi phê bình phải có tình đồng chí yêu thương lẫn nhau, phê bình việc chứ không phê bình người.
+
 Kỷ luật nghiêm minh, tự giác — kỷ luật tự giác có được nhờ lòng tự giác của đảng viên về nhiệm vụ của họ đối với Đảng, giúp "Đảng ta tuy đông người, nhưng khi tiến đánh chỉ như một người".
 Đoàn kết, thống nhất trong Đảng — dựa trên nền tảng chủ nghĩa Mác - Lênin, cương lĩnh, đường lối của Đảng, thực hành dân chủ rộng rãi, tự phê bình và phê bình, sống với nhau "có tình, có nghĩa".
+
 (Lưu ý: "Đảng phải thực hiện công tác xây dựng đội ngũ cán bộ, đảng viên của Đảng" là nội dung xây dựng Đảng, KHÔNG phải là nguyên tắc trong hoạt động của Đảng).
 
 Câu 90: Đoạn trích: "Trong Đảng thực hành dân chủ rộng rãi, thường xuyên và nghiêm chỉnh tự phê bình và phê bình là cách tốt nhất để củng cố sự đoàn kết và thống nhất trong Đảng" và "Đoàn kết là một truyền thống cực kỳ quý báu của Đảng và dân tộc ta. Các đồng chí từ Trung ương đến các chi bộ cần phải giữ gìn sự đoàn kết nhất trí của Đảng như giữ gìn con ngươi của mắt mình" nằm trong tác phẩm nào?
+
 Đáp án: Di chúc (1969). (Lưu ý: Ý về thực hành dân chủ rộng rãi, tự phê bình và phê bình cũng được nêu trong Báo cáo chính trị tại Đại hội II năm 1951).
 
 Câu 91: Theo Hồ Chí Minh, để trở thành "Đảng là đạo đức, là văn minh", yêu cầu đối với đội ngũ cán bộ, đảng viên là gì? Nếu Đảng không thực sự đạo đức, văn minh sẽ dẫn đến hậu quả gì?
 Đáp án:
 
 Yêu cầu: Đội ngũ cán bộ, đảng viên phải thấm nhuần đạo đức cách mạng (cần, kiệm, liêm, chính, chí công vô tư; trung với nước, hiếu với dân; có tình đồng chí yêu thương lẫn nhau), suốt đời phấn đấu cho lợi ích của Tổ quốc và nhân dân.
+
 Hậu quả nếu không đạo đức, văn minh: Đảng sẽ không trong sạch, vững mạnh; đội ngũ cán bộ bị thoái hóa, biến chất; Đảng sẽ bị mất quyền lãnh đạo.
+
 Trong tác phẩm "Sửa đổi lối làm việc" (10/1947), Hồ Chí Minh nêu lên 12 điều về tư cách của đảng cách mạng chân chính.
 
 Câu 92: Theo Hồ Chí Minh, việc cần làm "trước tiên" sau khi cuộc kháng chiến chống Mỹ, cứu nước hoàn toàn thắng lợi được nêu trong Di chúc là gì?
@@ -369,7 +432,10 @@ Câu 93: Theo Hồ Chí Minh, "cái gốc của mọi công việc" là gì? Mu�
 Đáp án: Cán bộ là cái gốc của mọi công việc; muôn việc thành công hay thất bại đều do cán bộ tốt hoặc kém. Tiêu chuẩn quan trọng nhất đối với người cán bộ, đảng viên là có đạo đức cách mạng (luôn tu dưỡng, rèn luyện đạo đức cách mạng, tuyệt đối trung thành với cách mạng, suốt đời phục vụ Đảng, phục vụ nhân dân).
 
 Câu 94: Theo quan điểm của chủ nghĩa Mác - Lênin và Hồ Chí Minh, Nhà nước Việt Nam mang bản chất của giai cấp nào và điều đó được quyết định ở chỗ nào?
-Đáp án: Nhà nước Việt Nam mang bản chất giai cấp công nhân (theo Mác - Lênin, nhà nước luôn mang bản chất giai cấp thống trị). Bản chất giai cấp công nhân của Nhà nước ta được quyết định bởi: (1) Nhà nước do Đảng Cộng sản Việt Nam lãnh đạo; (2) Tính định hướng xã hội chủ nghĩa trong sự phát triển đất nước; (3) Nguyên tắc tổ chức và hoạt động cơ bản của Nhà nước là nguyên tắc tập trung dân chủ.
+Đáp án: Nhà nước Việt Nam mang bản chất giai cấp công nhân (theo Mác - Lênin, nhà nước luôn mang bản chất giai cấp thống trị). Bản chất giai cấp công nhân của Nhà nước ta được quyết định bởi: 
+(1) Nhà nước do Đảng Cộng sản Việt Nam lãnh đạo; 
+(2) Tính định hướng xã hội chủ nghĩa trong sự phát triển đất nước;
+(3) Nguyên tắc tổ chức và hoạt động cơ bản của Nhà nước là nguyên tắc tập trung dân chủ.
 
 Câu 95: Bản chất giai cấp công nhân của Nhà nước thống nhất với tính nhân dân và tính dân tộc ở những điểm nào? (Lưu ý phương án sai khi hỏi riêng về tính nhân dân, dân tộc).
 Đáp án: Thống nhất vì Nhà nước ta ra đời là kết quả của cuộc đấu tranh lâu dài, gian khổ của toàn thể dân tộc; Nhà nước bảo vệ lợi ích của nhân dân, lấy lợi ích của dân tộc làm cơ bản; Nhà nước tổ chức nhân dân đấu tranh giải phóng dân tộc và xây dựng đất nước. (Lưu ý: Khi câu hỏi yêu cầu chọn đáp án SAI về "Tính nhân dân và dân tộc của nhà nước", đáp án sai là "Nhà nước mang bản chất giai cấp công nhân" vì đó là thuộc tính bản chất giai cấp).
@@ -400,6 +466,7 @@ Câu 100: Theo Hồ Chí Minh, kiểm soát quyền lực nhà nước được 
 Đáp án: Có 2 cách kiểm soát quyền lực nhà nước: từ trên xuống và từ dưới lên (phát huy vai trò, trách nhiệm của Đảng Cộng sản; kiểm soát quyền lực dựa trên cách thức tổ chức bộ máy nhà nước và việc phân công, phân nhiệm giữa các cơ quan thực thi quyền lực nhà nước; nhân dân là chủ thể tối cao kiểm soát quyền lực nhà nước).
 
 Câu 101: Trong hoạt động của Nhà nước, những căn bệnh nào được Hồ Chí Minh gọi là "giặc nội xâm", "giặc ở trong lòng", "bạn đồng minh của thực dân và phong kiến"? Muốn tẩy sạch tham ô, lãng phí trước hết phải tiêu diệt căn bệnh nào?
+
 Đáp án: Tham ô, lãng phí, quan liêu ("Tham ô, lãng phí và bệnh quan liêu, dù cố ý hay không, cũng là bạn đồng minh của thực dân và phong kiến"). Muốn tẩy sạch tham ô, lãng phí thì trước hết phải tiêu diệt bệnh quan liêu (bệnh chỉ quan tâm giấy tờ, xa rời thực tế, xa rời dân chúng).
 
 Câu 102: Thế nào là "bệnh công thần" và "bệnh mệnh lệnh" theo Hồ Chí Minh?
@@ -410,9 +477,14 @@ Bệnh mệnh lệnh: Ra mọi quyết định theo chủ quan cá nhân, áp đ
 
 Câu 103: Đâu không phải là nguyên nhân khách quan dẫn đến những tiêu cực trong hoạt động của bộ máy nhà nước theo tư tưởng Hồ Chí Minh?
 Đáp án: "Chủ nghĩa cá nhân" (vì chủ nghĩa cá nhân là nguyên nhân chủ quan, là nguồn gốc của mọi thứ tệ nạn) và "Do chưa có quy định về quyền trách nhiệm rõ ràng của cán bộ, đảng viên".
+
 CHƯƠNG 5: TƯ TƯỞNG HỒ CHÍ MINH VỀ ĐẠI ĐOÀN KẾT TOÀN DÂN TỘC VÀ ĐOÀN KẾT QUỐC TẾ
+
 Câu 104: Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc gồm mấy luận điểm lớn và hình thành trên những cơ sở nào?
-Đáp án: Gồm 5 luận điểm lớn. Hình thành trên các cơ sở: (1) Truyền thống yêu nước, nhân nghĩa, tinh thần cố kết cộng đồng của dân tộc Việt Nam; (2) Quan điểm của chủ nghĩa Mác - Lênin về vai trò của quần chúng nhân dân trong lịch sử; (3) Tổng kết thực tiễn thành công và thất bại của phong trào cách mạng Việt Nam và cách mạng thế giới.
+Đáp án: Gồm 5 luận điểm lớn. Hình thành trên các cơ sở: 
+(1) Truyền thống yêu nước, nhân nghĩa, tinh thần cố kết cộng đồng của dân tộc Việt Nam;
+(2) Quan điểm của chủ nghĩa Mác - Lênin về vai trò của quần chúng nhân dân trong lịch sử;
+(3) Tổng kết thực tiễn thành công và thất bại của phong trào cách mạng Việt Nam và cách mạng thế giới.
 
 Câu 105: Theo Hồ Chí Minh, đại đoàn kết toàn dân tộc có vai trò như thế nào trong sự nghiệp cách mạng?
 Đáp án: Là vấn đề có ý nghĩa chiến lược, quyết định thành công của cách mạng ("Đoàn kết, đoàn kết, đại đoàn kết; Thành công, thành công, đại thành công"); đồng thời là một mục tiêu, nhiệm vụ hàng đầu của cách mạng Việt Nam và là động lực chủ yếu để phát triển đất nước hiện nay.
@@ -434,26 +506,38 @@ Câu 109: Các mốc thời gian thành lập các hình thức Mặt trận dâ
 Đáp án:
 
 Hội Phản đế đồng minh: Năm 1930.
+
 Mặt trận Việt Nam độc lập đồng minh (Việt Minh): Ngày 19/5/1941.
+
 Mặt trận Liên hiệp quốc dân Việt Nam (Liên Việt): Năm 1951 (3/3/1951 — Đại hội hợp nhất Việt Minh - Liên Việt, nơi Bác nói câu "Đoàn kết, đoàn kết, đại đoàn kết. Thành công, thành công, đại thành công").
+
 Mặt trận Tổ quốc Việt Nam: Năm 1955.
+
 Mặt trận Dân tộc giải phóng miền Nam Việt Nam: Năm 1960 (20/12/1960).
 
 Câu 110: Nguyên tắc xây dựng và hoạt động của Mặt trận dân tộc thống nhất theo tư tưởng Hồ Chí Minh là gì? Vai trò của Đảng Cộng sản trong Mặt trận là gì?
 Đáp án:
 
 Nguyên tắc cốt lõi: Phải được xây dựng trên nền tảng liên minh công nhân - nông dân - trí thức và đặt dưới sự lãnh đạo của Đảng.
+
 Các nguyên tắc khác: Phải xuất phát từ mục tiêu vì nước, vì dân; phải hoạt động theo nguyên tắc hiệp thương dân chủ; phải đoàn kết lâu dài, chặt chẽ, đoàn kết thật sự, chân thành, thân ái giúp đỡ nhau cùng tiến bộ.
+
 Vai trò của Đảng: Đảng Cộng sản vừa là thành viên, vừa là lực lượng lãnh đạo Mặt trận dân tộc thống nhất (lãnh đạo thông qua năng lực, chính sách đúng đắn và uy tín, thuyết phục).
 
 Câu 111: Phương thức xây dựng khối đại đoàn kết dân tộc theo tư tưởng Hồ Chí Minh là gì? (Chọn phương án sai).
-Đáp án: (1) Làm tốt công tác vận động quần chúng (Dân vận); (2) Thành lập đoàn thể, tổ chức quần chúng phù hợp với từng đối tượng để tập hợp quần chúng; (3) Các đoàn thể, tổ chức quần chúng được tập hợp và đoàn kết trong Mặt trận dân tộc thống nhất. (Phương án SAI: "Phải thường xuyên phê bình, tự phê bình" hoặc "Nguyên tắc tập thể lãnh đạo, cá nhân phụ trách" — vì đây là nguyên tắc hoạt động của Đảng).
+Đáp án: 
+(1) Làm tốt công tác vận động quần chúng (Dân vận);
+(2) Thành lập đoàn thể, tổ chức quần chúng phù hợp với từng đối tượng để tập hợp quần chúng; 
+(3) Các đoàn thể, tổ chức quần chúng được tập hợp và đoàn kết trong Mặt trận dân tộc thống nhất. 
+(Phương án SAI: "Phải thường xuyên phê bình, tự phê bình" hoặc "Nguyên tắc tập thể lãnh đạo, cá nhân phụ trách" — vì đây là nguyên tắc hoạt động của Đảng).
 
 Câu 112: Mục đích và vai trò của đoàn kết quốc tế theo tư tưởng Hồ Chí Minh là gì? Sức mạnh dân tộc và sức mạnh thời đại bao gồm những yếu tố nào?
 Đáp án:
 
 Vai trò/Mục đích: Là vấn đề có tính nguyên tắc, một đòi hỏi khách quan của cách mạng Việt Nam nhằm kết hợp sức mạnh dân tộc với sức mạnh thời đại, tạo sức mạnh tổng hợp cho cách mạng Việt Nam chiến thắng kẻ thù; đồng thời góp phần cùng nhân dân thế giới thực hiện thắng lợi các mục tiêu cách mạng của thời đại.
+
 Sức mạnh dân tộc: Chủ nghĩa yêu nước; tinh thần đoàn kết; ý thức tự lực, tự cường.
+
 Sức mạnh thời đại: Là sức mạnh của phong trào cách mạng thế giới, sức mạnh của chủ nghĩa Mác - Lênin được xác lập bởi thắng lợi của Cách mạng Tháng Mười Nga năm 1917, sức mạnh của khoa học - kỹ thuật và sự đoàn kết của giai cấp công nhân, các dân tộc bị áp bức trên thế giới.
 
 Câu 113: Trong đoàn kết quốc tế, Hồ Chí Minh xác định cần đoàn kết với những lực lượng nào và lực lượng nào là nòng cốt?
@@ -467,11 +551,17 @@ Câu 114: Để đoàn kết với từng lực lượng quốc tế, theo Hồ 
 Đáp án:
 
 Đối với phong trào cộng sản và công nhân quốc tế: Giương cao ngọn cờ độc lập dân tộc gắn liền với chủ nghĩa xã hội; thực hiện đoàn kết thống nhất trên nền tảng chủ nghĩa Mác - Lênin và chủ nghĩa quốc tế vô sản, có lý, có tình.
+
 Đối với các dân tộc trên thế giới: Giương cao ngọn cờ độc lập, tự do và quyền bình đẳng giữa các dân tộc.
+
 Đối với các lực lượng tiến bộ trên thế giới: Giương cao ngọn cờ hòa bình, chống chiến tranh xâm lược.
 
 Câu 115: Tư tưởng Hồ Chí Minh đoàn kết vì thắng lợi của cách mạng Việt Nam đã định hướng cho việc hình thành bốn tầng mặt trận nào?
-Đáp án: (1) Mặt trận đại đoàn kết dân tộc; (2) Mặt trận đoàn kết Việt - Miên - Lào (ba nước Đông Dương); (3) Mặt trận nhân dân Á - Phi đoàn kết với Việt Nam; (4) Mặt trận nhân dân thế giới đoàn kết với Việt Nam chống đế quốc xâm lược.
+Đáp án: 
+(1) Mặt trận đại đoàn kết dân tộc;
+(2) Mặt trận đoàn kết Việt - Miên - Lào (ba nước Đông Dương); 
+(3) Mặt trận nhân dân Á - Phi đoàn kết với Việt Nam;
+(4) Mặt trận nhân dân thế giới đoàn kết với Việt Nam chống đế quốc xâm lược.
 
 Câu 116: Tổ chức nào là hình thức sơ khai của mặt trận thống nhất các dân tộc bị áp bức theo khuynh hướng vô sản?
 Đáp án: Hội Liên hiệp thuộc địa tại Pháp (1921) và Hội Liên hiệp các dân tộc bị áp bức Á - Đông tại Trung Quốc (1925).
@@ -479,19 +569,26 @@ Câu 116: Tổ chức nào là hình thức sơ khai của mặt trận thống 
 Câu 117: Nguyên tắc đoàn kết quốc tế theo tư tưởng Hồ Chí Minh là gì? Muốn tăng cường đoàn kết quốc tế, các đảng cộng sản trên thế giới cần kiên trì chống lại khuynh hưởng sai lầm của những chủ nghĩa nào?
 Đáp án:
 
-Nguyên tắc: Đoàn kết trên cơ sở thống nhất mục tiêu và lợi ích, có lý, có tình; đoàn kết trên cơ sở độc lập, tự chủ, tự lực, tự cường ("Làm bạn với tất cả mọi nước dân chủ và không gây thù oán với một ai"; "Chính sách ngoại giao của chính phủ thì chỉ có một điều tức là thân thiện với tất cả các nước dân chủ trên thế giới để giữ gìn hòa bình"; phương châm hành động giai đoạn 2/9/1945 - 19/12/1946: "Dĩ bất biến, ứng vạn biến").
+Nguyên tắc: Đoàn kết trên cơ sở thống nhất mục tiêu và lợi ích, có lý, có tình; đoàn kết trên cơ sở độc lập, tự chủ, tự lực, tự cường ("Làm bạn với tất cả mọi nước dân chủ và không gây thù oán với một ai"; "Chính sách ngoại giao của chính phủ thì chỉ có một điều tức là thân thiện với tất cả các nước dân chủ trên thế giới để giữ gìn hòa bình";
+phương châm hành động giai đoạn 2/9/1945 - 19/12/1946: "Dĩ bất biến, ứng vạn biến").
 Cần chống lại khuynh hướng sai lầm của: Chủ nghĩa Sô-vanh (nước lớn), chủ nghĩa vị kỷ dân tộc, chủ nghĩa cơ hội.
 
 Câu 118: Phân biệt các khẩu hiệu đoàn kết quốc tế của C. Mác, V.I. Lênin và Hồ Chí Minh:
 Đáp án:
 
 C. Mác: "Vô sản tất cả các nước, đoàn kết lại" (hay "Vô sản các nước trên thế giới liên hiệp lại").
+
 V.I. Lênin: "Vô sản tất cả các nước và các dân tộc bị áp bức, đoàn kết lại".
+
 Hồ Chí Minh: "Lao động tất cả các nước, đoàn kết lại" và "Nhân dân yêu chuộng hòa bình và công lý trên thế giới đoàn kết lại".
 
 Câu 119: Phương châm đối ngoại của Đảng Cộng sản Việt Nam qua các kỳ Đại hội VII, VIII, IX gắn với các từ khóa nào?
-Đáp án: Đại hội VII (1991): "muốn là bạn"; Đại hội VIII (1996): "sẵn sàng là bạn"; Đại hội IX (2001): "là bạn và đối tác tin cậy" với các nước trong cộng đồng quốc tế.
+
+Đáp án: Đại hội VII (1991): "muốn là bạn"; Đại hội VIII (1996): "sẵn sàng là bạn"; 
+Đại hội IX (2001): "là bạn và đối tác tin cậy" với các nước trong cộng đồng quốc tế.
+
 CHƯƠNG 6: TƯ TƯỞNG HỒ CHÍ MINH VỀ VĂN HÓA, ĐẠO ĐỨC, CON NGƯỜI
+
 Câu 120: Định nghĩa về văn hóa của Hồ Chí Minh: "Vì lẽ sinh tồn cũng như mục đích của cuộc sống, loài người mới sáng tạo và phát minh ra ngôn ngữ, chữ viết, đạo đức, pháp luật, khoa học, tôn giáo, văn học, nghệ thuật, những công cụ cho sinh hoạt hàng ngày về mặc, ăn, ở và các phương thức sử dụng. Toàn bộ những sáng tạo và phát minh đó tức là văn hóa..." được đưa ra vào thời gian nào và trong tác phẩm nào?
 Đáp án: Tháng 8/1943, ở phần cuối tác phẩm "Nhật ký trong tù". Đây là cách tiếp cận văn hóa theo nghĩa rộng.
 
@@ -501,38 +598,53 @@ Câu 121: Theo Hồ Chí Minh, để văn hóa phát triển tự do thì trư�
 Câu 122: Quan điểm của Hồ Chí Minh về vai trò và chức năng của văn hóa là gì? (Chọn phương án sai).
 Đáp án:
 
-Vai trò/Chức năng: Văn hóa là mục tiêu, động lực của sự nghiệp cách mạng; Văn hóa là một mặt trận ("Kháng chiến hóa văn hóa, văn hóa hóa kháng chiến"); Văn hóa phục vụ quần chúng nhân dân; Văn hóa thuộc kiến trúc thượng tầng. Nhìn tổng quát, chức năng của văn hóa là "Văn hóa soi đường cho quốc dân đi" (bồi dưỡng tư tưởng đúng đắn, mở rộng hiểu biết nâng cao dân trí, bồi dưỡng phẩm chất phong cách lối sống tốt đẹp hướng tới chân - thiện - mỹ).
+Vai trò/Chức năng: Văn hóa là mục tiêu, động lực của sự nghiệp cách mạng; Văn hóa là một mặt trận ("Kháng chiến hóa văn hóa, văn hóa hóa kháng chiến"); 
+
+Văn hóa phục vụ quần chúng nhân dân; Văn hóa thuộc kiến trúc thượng tầng. Nhìn tổng quát, chức năng của văn hóa là "Văn hóa soi đường cho quốc dân đi" (bồi dưỡng tư tưởng đúng đắn, mở rộng hiểu biết nâng cao dân trí, bồi dưỡng phẩm chất phong cách lối sống tốt đẹp hướng tới chân - thiện - mỹ).
+
 Phương án SAI: "Văn hóa là vấn đề mang tính sách lược" (vì văn hóa mang tính chiến lược).
 
 Câu 123: Năm điểm lớn định hướng xây dựng nền văn hóa dân tộc (thời kỳ trước Cách mạng Tháng Tám 1945) theo Hồ Chí Minh là gì? (Chọn phương án sai).
 Đáp án:
 
 Xây dựng tâm lý: tinh thần độc lập tự cường.
+
 Xây dựng luân lý: biết hy sinh mình, làm lợi cho quần chúng.
+
 Xây dựng xã hội: mọi sự nghiệp có liên quan đến phúc lợi của nhân dân trong xã hội.
+
 Xây dựng chính trị: dân quyền.
+
 Xây dựng kinh tế.
+
 (Phương án SAI: "Xây dựng xã hội: xã hội chủ nghĩa" hoặc "Xây dựng nền văn hóa tiên tiến, đậm đà bản sắc dân tộc").
 
 Câu 124: Tính chất của nền văn hóa mới theo tư tưởng Hồ Chí Minh trong từng thời kỳ cách mạng là gì?
 Đáp án:
 
 Trong thời kỳ cách mạng dân tộc dân chủ nhân dân: Nền văn hóa có tính chất Dân tộc, Khoa học, Đại chúng.
+
 Trong thời kỳ xây dựng chủ nghĩa xã hội: Nền văn hóa có nội dung xã hội chủ nghĩa và tính chất dân tộc.
+
 Trong thời kỳ đổi mới hiện nay (Văn kiện Đại hội XI): Nền văn hóa tiên tiến, đậm đà bản sắc dân tộc.
+
 
 Câu 125: Lần đầu tiên Hồ Chí Minh đề cập đến vấn đề đạo đức cách mạng ở mục đầu tiên trong tác phẩm nào? Tác phẩm "Đạo đức cách mạng" và "Nâng cao đạo đức cách mạng, quét sạch chủ nghĩa cá nhân" được viết năm nào?
 Đáp án: Lần đầu tiên đề cập ở mục đầu tiên ("Tư cách một người cách mệnh") trong tác phẩm "Đường kách mệnh" (1927). Tác phẩm "Đạo đức cách mạng" viết năm 1958; tác phẩm "Nâng cao đạo đức cách mạng, quét sạch chủ nghĩa cá nhân" viết năm 1969.
 
 Câu 126: Theo Hồ Chí Minh, đạo đức cách mạng có vai trò như thế nào? Luận điểm "Cũng như sông thì có nguồn mới có nước... Người cách mạng phải có đạo đức, không có đạo đức thì dù tài giỏi mấy cũng không lãnh đạo được nhân dân" trích trong tác phẩm nào?
+
 Đáp án: Đạo đức là cái gốc, là nền tảng của người cách mạng ("Đức là gốc của tài, hồng là gốc của chuyên"); là nhân tố tạo nên sức hấp dẫn của chủ nghĩa xã hội; là điều kiện để người cách mạng lãnh đạo được nhân dân ("Sức có mạnh mới gánh được nặng và đi được xa. Người cách mạng phải có đạo đức cách mạng làm nền tảng..."). Đoạn trích "Cũng như sông thì có nguồn..." trích trong tác phẩm "Đạo đức cách mạng" (1958), nói về vai trò của đạo đức cách mạng.
 
 Câu 127: Bốn chuẩn mực đạo đức cách mạng cơ bản của con người Việt Nam trong thời đại mới theo tư tưởng Hồ Chí Minh là gì?
 Đáp án:
 
 Trung với nước, hiếu với dân.
+
 Cần, kiệm, liêm, chính, chí công vô tư.
+
 Thương yêu con người, sống có tình nghĩa.
+
 Có tinh thần quốc tế trong sáng.
 
 Câu 128: Phẩm chất đạo đức nào bao trùm, quan trọng nhất, chi phối các phẩm chất khác của người cách mạng và thể hiện sự kế thừa, phát triển giá trị đạo đức truyền thống?
@@ -545,12 +657,17 @@ Câu 129: Phẩm chất đạo đức nào gắn liền với hoạt động hà
 Đáp án: Cần, kiệm, liêm, chính, chí công vô tư.
 
 Cần: Siêng năng, chăm chỉ, cố gắng dẻo dai, lao động có kế hoạch, sáng tạo, năng suất cao, tự lực cánh sinh.
+
 Kiệm: Tiết kiệm sức lao động, thì giờ, tiền của của dân, của nước, của bản thân; hoạt động, tiêu dùng với công sức, của cải, thời gian tối thiểu và đạt hiệu quả tối đa; không xa xỉ, không hoang phí, không bừa bãi.
+
 Liêm: Trong sạch, không tham lam; luôn tôn trọng của công, của dân; không tham địa vị, không tham tiền tài, không tham sung sướng, không ham người tâng bốc mình.
+
 Chính: Không tà, thẳng thắn, đứng đắn, thể hiện trong cả 3 mối quan hệ (đối với mình, đối với người, đối với việc).
+
 Chí công vô tư: Hoàn toàn vì lợi ích chung, không tư lợi, không thiên tư, thiên vị, công tâm; "khi làm bất cứ việc gì cũng đừng nghĩ đến mình trước... khi hưởng thụ thì nên đi sau"; "lo trước thiên hạ, vui sau thiên hạ".
 
 Câu 130: Chuẩn mực đạo đức nào được coi là một trong những chuẩn mực cao đẹp nhất của con người, được hình thành từ sự kế thừa truyền thống nhân nghĩa của dân tộc kết hợp với chủ nghĩa nhân đạo cộng sản?
+
 Đáp án: Yêu thương con người, sống có tình nghĩa ("Mỗi người phải chặt chẽ và nghiêm khắc với mình; rộng rãi, độ lượng và giàu lòng vị tha đối với người khác, phải có thái độ tôn trọng quyền của con người"; "Nếu thuộc bao nhiêu sách mà sống không có tình có nghĩa thì sao gọi là hiểu chủ nghĩa Mác - Lênin được").
 
 Câu 131: Phẩm chất đạo đức nào của Hồ Chí Minh là mới so với quan niệm đạo đức truyền thống của người Việt Nam? Luận điểm "Quan sơn muôn dặm một nhà, Bốn phương vô sản đều là anh em" thể hiện phẩm chất nào?
@@ -560,15 +677,21 @@ Câu 132: Ba nguyên tắc xây dựng, rèn luyện đạo đức mới theo t�
 Đáp án:
 
 Nói đi đôi với làm, phải nêu gương về đạo đức — là nguyên tắc quan trọng bậc nhất, đặc trưng cơ bản nhất, thể hiện sự thống nhất giữa lý luận với thực tiễn ("Một tấm gương sống còn có giá trị hơn một trăm bài diễn văn tuyên truyền", chống thói đạo đức giả).
+
 Xây đi đôi với chống — là nền tảng đạo đức mới, thể hiện tinh thần nhân đạo chiến đấu ("Mỗi con người đều có phần thiện và ác ở trong lòng. Ta phải biết làm cho phần tốt ấy nảy nở trong mỗi con người như hoa mùa xuân và phần xấu bị mất dần đi...").
+
 Phải tu dưỡng đạo đức suốt đời — ("Đạo đức cách mạng không phải trên trời sa xuống. Nó do đấu tranh, rèn luyện bền bỉ hàng ngày mà phát triển và củng cố. Cũng như ngọc càng mài càng sáng, vàng càng luyện càng trong" — trích trong tác phẩm "Đạo đức cách mạng").
+
 (Phương án SAI: "Lý luận gắn liền với thực tiễn" — vì đây là nguyên tắc phương pháp luận nghiên cứu, không phải tên nguyên tắc rèn luyện đạo đức).
 
 Câu 133: Khái niệm con người trong tư tưởng Hồ Chí Minh dùng để chỉ ai? Câu nói "Trong tính hiện thực của nó, bản chất con người là tổng hòa của các mối quan hệ xã hội" và "Con người là chủ thể sáng tạo ra lịch sử" là của ai?
+
 Đáp án: Khái niệm con người trong tư tưởng Hồ Chí Minh dùng để chỉ con người Việt Nam cụ thể, lịch sử (cá nhân và cả cộng đồng dân tộc, nhân loại). Hai câu nói kinh điển trên là của C. Mác.
 
 Câu 134: Vai trò của con người theo quan niệm của Hồ Chí Minh là gì? Luận điểm "Muốn xây dựng chủ nghĩa xã hội trước hết cần phải có những con người xã hội chủ nghĩa" là của ai?
+
 Đáp án: Con người là vốn quý nhất, là nhân tố quyết định thành công của sự nghiệp cách mạng; con người vừa là mục tiêu, vừa là động lực của cách mạng ("vô luận việc gì, đều do người làm ra, và từ nhỏ đến to, từ gần đến xa, đều thế cả"). Luận điểm "Muốn xây dựng chủ nghĩa xã hội trước hết cần phải có những con người xã hội chủ nghĩa" là của Hồ Chí Minh.
 
 Câu 135: Luận điểm "Vì lợi ích mười năm thì phải trồng cây, vì lợi ích trăm năm thì phải trồng người" Hồ Chí Minh mượn ý của ai và thể hiện tư tưởng gì? Văn kiện Đại hội nào khẳng định "Con người là trung tâm của chiến lược phát triển, đồng thời là chủ thể phát triển"?
+
 Đáp án: Hồ Chí Minh mượn ý của Quản Trọng (nhà tư tưởng thời Xuân Thu - Trung Quốc), thể hiện ý nghĩa chiến lược của việc xây dựng con người ("Xây dựng con người là yêu cầu khách quan của sự nghiệp cách mạng, vừa cấp bách vừa lâu dài, có ý nghĩa chiến lược"). Quan điểm "Con người là trung tâm của chiến lược phát triển, đồng thời là chủ thể phát triển..." được nêu trong Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (bổ sung, phát triển năm 2011 — Đại hội XI).
