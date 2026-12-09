@@ -857,3 +857,117 @@ Câu 134: Vai trò của con người theo quan niệm của Hồ Chí Minh là 
 Câu 135: Luận điểm "Vì lợi ích mười năm thì phải trồng cây, vì lợi ích trăm năm thì phải trồng người" Hồ Chí Minh mượn ý của ai và thể hiện tư tưởng gì? Văn kiện Đại hội nào khẳng định "Con người là trung tâm của chiến lược phát triển, đồng thời là chủ thể phát triển"?
 
 Đáp án: Hồ Chí Minh mượn ý của Quản Trọng (nhà tư tưởng thời Xuân Thu - Trung Quốc), thể hiện ý nghĩa chiến lược của việc xây dựng con người ("Xây dựng con người là yêu cầu khách quan của sự nghiệp cách mạng, vừa cấp bách vừa lâu dài, có ý nghĩa chiến lược"). Quan điểm "Con người là trung tâm của chiến lược phát triển, đồng thời là chủ thể phát triển..." được nêu trong Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (bổ sung, phát triển năm 2011 — Đại hội XI).
+
+VĂN KIỆN VÀ LỜI NÓI.
+
+Câu hỏi: Luận điểm: "Trong giai đoạn này, quyền lợi của giai cấp công nhân và nhân dân lao động và của dân tộc là một. Chính vì Đảng Lao động Việt Nam là Đảng của giai cấp công nhân và nhân dân lao động, cho nên nó phải là Đảng của dân tộc Việt Nam" được trích từ Văn kiện nào?
+
+Câu trả lời: B) Báo cáo chính trị tại Đại hội Đảng toàn quốc lần thứ II (2/1951)
+
+Câu hỏi: Luận điểm: "Trong giai đoạn này, quyền lợi của giai cấp công nhân và nhân dân lao động và của dân tộc là một. Chính vì Đảng Lao động Việt Nam là Đảng của giai cấp công nhân và nhân dân lao động, cho nên nó phải là Đảng của dân tộc Việt Nam" được trích từ Văn kiện nào?
+
+Câu trả lời: B) Báo cáo chính trị tại Đại hội Đảng toàn quốc lần thứ II (2/1951)
+
+Câu hỏi: Luận điểm: "Người ta chỉ có thể trở thành người cộng sản khi biết làm giàu trí óc của mình bằng sự hiểu biết tất cả những kho tàng tri thức mà nhân loại đã tạo ra", của ai?
+
+Câu trả lời: B) V.I. Lênin
+
+Câu hỏi: Luận điểm: "Vì lẽ sinh tồn cũng như mục đích của cuộc sống, loài người mới sáng tạo và phát minh ra ngôn ngữ, chữ viết, đạo đức, pháp luật, khoa học, tôn giáo, văn học, nghệ thuật, những công cụ cho sinh hoạt hàng ngày về mặc, ăn, ở và các phương thức sử dụng. Toàn bộ những sáng tạo và phát minh đó tức là văn hóa. Văn hóa là sự tổng hợp của mọi phương thức sinh hoạt cùng với biểu hiện của nó mà loài người đã sản sinh ra nhằm thích ứng những nhu cầu đời sống và đòi hỏi của sự sinh tồn" được Hồ Chí Minh đưa ra trong tác phẩm nào?
+
+Câu trả lời: B) Nhật ký trong tù
+
+Câu hỏi: Luận điểm của Hồ Chí Minh: "Nước Việt Nam có quyền hưởng tự do và độc lập, và thực sự đã trở thành một nước tự do và độc lập. Toàn thể dân tộc Việt Nam quyết đem tất cả tinh thần và lực lượng, tính mệnh và của cải để giữ vững quyền tự do và độc lập ấy" trích trong tác phẩm nào?
+
+Câu trả lời: B) Tuyên ngôn Độc lập (2-9-1945)
+
+Câu hỏi: Khái niệm: "Tư tưởng Hồ Chí Minh là một hệ thống quan điểm toàn diện và sâu sắc về những vấn đề cơ bản của cách mạng Việt Nam, kết quả của sự vận dụng và phát triển sáng tạo chủ nghĩa Mác - Lênin vào điều kiện cụ thể của nước ta, kế thừa và phát triển các giá trị truyền thống tốt đẹp của dân tộc, tiếp thu tinh hoa văn hóa nhân loại; là tài sản tinh thần vô cùng to lớn và quý giá của Đảng và dân tộc ta, mãi mãi soi đường cho sự nghiệp cách mạng của nhân dân ta giành thắng lợi" được đưa ra tại Đại hội Đảng lần thứ mấy?
+
+Câu trả lời: d. Đại hội Đảng toàn quốc lần thứ XI
+
+Câu hỏi: Luận điểm: "Dân ta có một lòng nồng nàn yêu nước. Đó là một truyền thống quý báu của ta. Từ xưa đến nay, mỗi khi Tổ quốc bị xâm lăng, thì tinh thần ấy lại sôi nổi, nó kết thành một làn sóng vô cùng mạnh mẽ, to lớn, nó lướt qua mọi sự nguy hiểm, khó khăn, nó nhấn chìm tất cả lũ bán nước và cướp nước" của ai?
+
+Câu trả lời: B) Hồ Chí Minh
+
+Câu hỏi: Đoạn trích sau đây nằm trong tác phẩm nào của Hồ Chí Minh: "Trong Đảng thực hành dân chủ rộng rãi, thường xuyên và nghiêm chỉnh tự phê bình và phê bình là cách tốt nhất để củng cố sự đoàn kết và thống nhất trong Đảng".
+
+Câu trả lời: A) Di chúc
+
+Câu hỏi: Hồ Chí Minh: "Đạo đức cách mạng không phải trên trời sa xuống, nó do đấu tranh, rèn luyện bền bỉ hàng ngày mà phát triển và củng cố. Cũng như ngọc càng mài càng sáng, vàng càng luyện càng trong" nói về nguyên tắc xây dựng đạo đức nào và trích từ tác phẩm nào?
+
+Câu trả lời: Nguyên tắc tu dưỡng đạo đức suốt đời; trích từ tác phẩm "Đạo đức cách mạng" (1958).
+
+Luận điểm của Hồ Chí Minh: "Đảng ta là một đảng cầm quyền. Mỗi đảng viên và cán bộ phải thực sự thấm nhuần đạo đức cách mạng, thật sự cần kiệm liêm chính, chí công vô tư. Phải giữ gìn Đảng ta thật trong sạch, phải xứng đáng là người lãnh đạo, là người đầy tớ thật trung thành của nhân dân" được trích trong tác phẩm nào?
+
+Câu trả lời: b. Di chúc
+
+Câu 71: Đảng khẳng định: "Đảng lấy chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh làm nền tảng tư tưởng, kim chỉ nam cho hành động tại Đại hội Đảng toàn quốc lần thứ mấy?
+
+Câu trả lời: c. Đại hội Đảng toàn quốc lần thứ VII
+
+Luận điểm: "Đảng muốn vững thì phải có chủ nghĩa làm cốt, trong đảng ai cũng phải hiểu, ai cũng phải theo chủ nghĩa ấy. Đảng mà không có chủ nghĩa cũng như người không có trí khôn, tàu không có bàn chỉ nam. Bây giờ học thuyết nhiều, chủ nghĩa nhiều, nhưng chủ nghĩa chân chính nhất, chắc chắn nhất, cách mệnh nhất là chủ nghĩa Lênin". Luận điểm trên đề cập đến vấn đề gì trong tư tưởng Hồ Chí Minh về Đảng Cộng sản Việt Nam?
+
+Câu trả lời: C) Nền tảng tư tưởng của Đảng
+
+Chủ trương tạm gác khẩu hiệu "cách mạng ruộng đất", tập trung vào nhiệm vụ giải phóng dân tộc được thông qua tại Hội nghị Trung ương lần thứ mấy của Đảng?
+
+Câu trả lời: B) Hội nghị Trung ương 6
+
+ Luận điểm: "Đảng muốn vững thì phải có chủ nghĩa làm cốt, trong đảng ai cũng phải hiểu, ai cũng phải theo chủ nghĩa ấy. Đảng mà không có chủ nghĩa cũng như người không có trí khôn, tàu không có bàn chỉ nam. Bây giờ học thuyết nhiều, chủ nghĩa nhiều, nhưng chủ nghĩa chân chính nhất, chắc chắn nhất, cách mệnh nhất là chủ nghĩa Lênin". Luận điểm trên đề cập đến vấn đề gì trong tư tưởng Hồ Chí Minh về Đảng Cộng sản Việt Nam?
+ 
+Câu trả lời: B) Nền tảng tư tưởng của Đảng
+
+ (Trang 8): Đoạn trích sau đây nằm ở tác phẩm nào của Hồ Chí Minh? "Đoàn kết là một truyền thống cực kỳ quý báu của Đảng và dân tộc ta. Các đồng chí từ Trung ương đến các chi bộ cần phải giữ gìn sự đoàn kết nhất trí của Đảng như giữ gìn con ngươi của mắt mình"
+ 
+Câu trả lời: B) Di chúc
+
+Luận điểm: "Trong mấy triệu người cũng có người thế này thế khác, nhưng thế này hay thế khác đều dòng dõi tổ tiên ta. Vậy nên ta phải khoan hồng, đại độ. Ta phải nhận rằng đã là con Lạc cháu Hồng thì ai cũng có ít hay nhiều lòng ái quốc" thể hiện tư tưởng Hồ Chí Minh về vấn đề gì?
+
+Câu trả lời: B) Điều kiện thực hiện đoàn kết dân tộc
+
+Đảng ta khẳng định: "Kiên định và vận dụng phát triển sáng tạo chủ nghĩa Mác – Lênin, tư tưởng Hồ Chí Minh" trong Đại hội mấy?
+
+Câu trả lời: C) Đại hội Đảng toàn quốc lần thứ XI (2011)
+
+Đoạn trích sau đây nằm ở tác phẩm nào của Hồ Chí Minh: "việc cần phải làm trước tiên là chỉnh đốn lại Đảng, làm cho mỗi đảng viên, mỗi đoàn viên, mỗi chi bộ đều ra sức làm tròn nhiệm vụ Đảng giao phó cho mình, toàn tâm, toàn ý phục vụ nhân dân. Làm được như vậy, thì dù công việc to lớn mấy, khô khan mấy chúng ta cũng nhất định thắng lợi".
+
+Câu trả lời: C) Di chúc
+
+Đoạn trích sau đây nằm trong tác phẩm nào của Hồ Chí Minh: "Trong Đảng thực hành dân chủ rộng rãi, thường xuyên và nghiêm chỉnh tự phê bình và phê bình là cách tốt nhất để củng cố sự đoàn kết và thống nhất trong Đảng".
+
+Câu trả lời: D) Báo cáo chính trị tại Đại hội II của Đảng (2/1951)
+
+Việc khẳng định, lấy chủ nghĩa Mác - Lênin, tư tưởng Hồ Chí Minh làm nền tảng tư tưởng và kim chỉ nam cho hành động, được ghi nhận trong những văn kiện nào của Đảng, Nhà nước?
+
+Câu trả lời: A) Văn kiện Đại hội VII (1991), Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (1991) và Hiến pháp nước cộng hòa xã hội chủ nghĩa Việt Nam năm 1992 và 2013
+
+Luận điểm của Hồ Chí Minh: "Đạo đức cách mạng không phải trên trời sa xuống. Nó do đấu tranh, rèn luyện bền bỉ hàng ngày mà phát triển và củng cố. Cũng như ngọc càng mài càng sáng, vàng càng luyện càng trong" được trích trong tác phẩm nào?
+
+Câu trả lời: B) Đạo đức cách mạng (1958)
+
+Hội nghị Trung ương Đảng nào đã đưa ra nghị quyết: Hội nghị hiệp nhất Đảng do Nguyễn Ái Quốc chủ trì có nhiều sai lầm, "Chỉ lo đến phản đế mà quên mất lợi ích giai cấp đấu tranh, ấy là một sự rất nguy hiểm"?
+
+Câu trả lời: B) Tháng 10-1930
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
